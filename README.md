@@ -1,0 +1,2 @@
+# vidmind
+video analyzing system
